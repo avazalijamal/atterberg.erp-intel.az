@@ -10,6 +10,9 @@ Geotexniki laboratoriya üçün Windows və veb tətbiqi. İnterfeys: Azərbayca
 
 - [Hostinger-də quraşdırma təlimatı](INSTALL.md)
 - [Laboratoriya operatoru üçün istifadə təlimatı](README-USER-MANUAL.md)
+- [YouTube pleylisti — Atterberg Lab Pro video təlimatları](https://www.youtube.com/playlist?list=PLYCqxvLte2Jw)
+- [Qısa təqdimat videosu](https://www.youtube.com/watch?v=j69Ou-7oVWs&list=PLYCqxvLte2Jw&index=2)
+- [Ətraflı səsli operator təlimatı](https://www.youtube.com/watch?v=4P_rw_r7vRs&list=PLYCqxvLte2Jw&index=1)
 
 ![Sınaq avadanlıqlarının sxematik təsviri](assets/equipment.png)
 
