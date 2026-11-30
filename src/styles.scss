@@ -1,0 +1,10 @@
+@use "sass:color";
+$accent:#087e72;
+:root{font-family:Inter,"Segoe UI",sans-serif;color:#14283b;background:#f0f5f7;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px}button,input{font:inherit}a{color:$accent}p{line-height:1.6}.muted{color:#4d6476}.stack{display:grid;gap:20px}.ant-table-wrapper{overflow:auto}.ant-card .ant-card-head-title{white-space:normal}.ant-btn:focus-visible,a:focus-visible{outline:3px solid $accent;outline-offset:3px}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.spacer{flex:1}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}.metric{padding:13px;border:1px solid #dce7eb;border-radius:10px;background:#f5faf9}.metric b{display:block;margin-top:6px;font-size:1.3rem}.measure{display:grid;grid-template-columns:repeat(3,minmax(112px,1fr));gap:8px;min-width:365px}.measure.ll{grid-template-columns:repeat(4,minmax(112px,1fr));min-width:486px}.measure .ant-form-item{margin:0}.measurementBlock{overflow-x:auto}.editorGrid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);gap:20px;align-items:start}
+@media(max-width:1050px){.editorGrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){
+  .measure,.measure.ll{grid-template-columns:repeat(2,minmax(0,1fr));min-width:0}
+  .editorGrid .ant-card-body{padding:14px}
+  .editorGrid .ant-collapse-content>.ant-collapse-content-box{padding:12px}
+}

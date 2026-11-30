@@ -1,0 +1,8 @@
+node_modules
+vendor
+.env
+.npm-cache
+.tools
+.git
+public/app
+storage/logs

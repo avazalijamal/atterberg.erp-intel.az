@@ -1,0 +1,20 @@
+{
+  "name": "atterberg/lab-pro",
+  "description": "Geotechnical laboratory measurements, calculations and draft reports",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.4.1",
+    "dompdf/dompdf": "^3.1",
+    "laravel/framework": "^13.0",
+    "phpoffice/phpspreadsheet": "^5.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
