@@ -6,6 +6,11 @@ Geotexniki laboratoriya üçün Windows və veb tətbiqi. İnterfeys: Azərbayca
 
 > React, Ant Design, Laravel və MySQL ilə hazırlanmış veb tətbiqin quraşdırma və istifadə qaydaları [Veb tətbiq təlimatında](docs/WEB.md) verilir. Aşağıdakı mətn orijinal texniki spesifikasiyanı təsvir edir.
 
+## Təlimatlar
+
+- [Hostinger-də quraşdırma təlimatı](INSTALL.md)
+- [Laboratoriya operatoru üçün istifadə təlimatı](README-USER-MANUAL.md)
+
 ![Sınaq avadanlıqlarının sxematik təsviri](assets/equipment.png)
 
 ![Atterberg hədləri](assets/consistency-states.png)
